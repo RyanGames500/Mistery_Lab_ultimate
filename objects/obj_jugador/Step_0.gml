@@ -78,7 +78,15 @@ if (is_dead) {
             exit;
         }
     }    
-    
+    if (death_type == "pozo") {
+        hsp = 0;
+        vsp = 0;
+        visible = false;
+        if (!instance_exists(obj_game_over)) {
+            instance_create_layer(0, 0, "Instances", obj_game_over);
+        }
+        exit;
+    }    
     if (death_type == "hoyo_negro") {
         vsp = 0;
         if (image_xscale < 0) image_xscale = abs(image_xscale);

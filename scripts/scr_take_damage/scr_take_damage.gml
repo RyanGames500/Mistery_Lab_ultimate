@@ -3,7 +3,7 @@ function player_take_damage(_damage, _instant_kill, _type) {
     // ESTO TE DIRÁ LA VERDAD EN LA VENTANA DE "OUTPUT"
     show_debug_message("¿Es invencible al entrar?: " + string(invincible));
     
-    if (invincible || is_dead) {
+    if ((invincible && !_instant_kill) || is_dead) {
         show_debug_message("¡Entró al IF de invencibilidad, saliendo!");
         exit; 
     }
