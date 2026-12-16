@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"guardar_progreso_niveles",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"guardar_progreso_niveles",
+  "parent":{
+    "name":"NIVELES",
+    "path":"folders/FUNCIONES/NIVELES.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

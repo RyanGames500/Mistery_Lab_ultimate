@@ -1,0 +1,1 @@
+x = 1075*global.razx
