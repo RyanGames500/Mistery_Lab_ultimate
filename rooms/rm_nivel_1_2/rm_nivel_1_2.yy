@@ -306,6 +306,7 @@
     {"name":"inst_42B040FF","path":"rooms/rm_nivel_1_2/rm_nivel_1_2.yy",},
     {"name":"inst_4192F1B6","path":"rooms/rm_nivel_1_2/rm_nivel_1_2.yy",},
     {"name":"inst_9532BB94","path":"rooms/rm_nivel_1_2/rm_nivel_1_2.yy",},
+    {"name":"inst_49CC172","path":"rooms/rm_nivel_1_2/rm_nivel_1_2.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -416,6 +417,7 @@
         {"$GMRInstance":"v4","%Name":"inst_0E645E09","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_0E645E09","objectId":{"name":"obj_coleccionable_diamante","path":"objects/obj_coleccionable_diamante/obj_coleccionable_diamante.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":3408.8,"y":3536.8,},
         {"$GMRInstance":"v4","%Name":"inst_C6483EBF","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_C6483EBF","objectId":{"name":"obj_coleccionable_diamante","path":"objects/obj_coleccionable_diamante/obj_coleccionable_diamante.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":3472.8,"y":3536.8,},
         {"$GMRInstance":"v4","%Name":"inst_7B5D0B21","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_7B5D0B21","objectId":{"name":"obj_coleccionable_diamante","path":"objects/obj_coleccionable_diamante/obj_coleccionable_diamante.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":3536.8,"y":3536.8,},
+        {"$GMRInstance":"v4","%Name":"inst_49CC172","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_49CC172","objectId":{"name":"obj_Win","path":"objects/obj_Win/obj_Win.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":224.0,"y":672.0,},
       ],"layers":[],"name":"Diamantes","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRTileLayer":"","%Name":"Tiles_1","depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_1","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":250,"SerialiseWidth":400,"TileCompressedData":[
           -9628,0,88,32,34,35,36,33,34,35,36,33,34,35,36,33,34,35,36,33,34,35,36,33,34,35,36,33,34,35,36,33,34,
